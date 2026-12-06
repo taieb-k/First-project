@@ -2,3 +2,4 @@
 # author Taieb
 name = "taieb"
 print ("my name is", name)
+print ("my age is 20")
